@@ -1,0 +1,8 @@
+# Python and Django ignores
+*.pyc
+*~
+__pycache__/
+*.sqlite3
+venv/
+env/
+.env
